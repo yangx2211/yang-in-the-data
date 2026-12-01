@@ -2,18 +2,19 @@
 layout: default
 ---
 
-[Home](./) · [Examples & workshops](dataviz-examples.html) · [Critique by Design](critique-by-design.html) · [Final project](final-project-part-one.html)
-
----
+[Home](./) · [Critique by Design](critique-by-design.html) · [Government debt](visualizing-government-debt.html)
 
 # Examples & workshops
 
-This page will collect visualization examples, in-class exercises, and short reflections throughout the course.
+## Crafting for Clarity · Housing affordability
 
-## Visualization examples
+For this redesign exercise, I compared how far house price-to-income ratios were above or below each country’s own historical average. Sorting the bars and using a shared zero line makes it easier to see which countries were furthest from their usual levels in late 2013.
 
-*Coming soon.* For each example, I will note its source, intended audience, main takeaway, and the design choices that help or hinder understanding.
+![Sorted bars comparing fourth-quarter 2013 housing price-to-income ratios with each country's historical average.](assets/workshops/housing-chart.png)
 
-## Workshop exercises
+*Source for the exercise values: CMU Telling Stories with Data, Crafting for Clarity course workbook exercise.*
 
-*Coming soon.* This section will document charts, experiments, and lessons from class workshops.
+## More design examples
+
+- [Government debt](visualizing-government-debt.html) shows how a chart of changes can answer a two-year comparison directly.
+- [Deadliest animals](deadliest-animals.html) shows how interaction can help readers compare small values in a chart with a wide range.

@@ -3,53 +3,24 @@ layout: default
 permalink: /
 ---
 
-[Home](./) · [Examples & workshops](dataviz-examples.html) · [Critique by Design](critique-by-design.html) · [Final project](final-project-part-one.html)
-
----
-
 # About me
 
-Hi, I'm Yang, an MIS student at Carnegie Mellon University. This is my portfolio for *Telling Stories with Data*, where I am learning how to turn data into clear, useful visual stories.
+Hi, I’m Yang, an MIS student at Carnegie Mellon University. This portfolio brings together my work in *Telling Stories with Data*, from classroom exercises to an interactive article about AI and jobs.
 
-I am interested in the connection between information, technology, and everyday decisions. This space will collect my course exercises, visualization critiques, and project work as I learn and experiment.
+## Final project · Better Than Us, or Replacing Us?
 
-## What I hope to learn
+How do people’s expectations about AI and jobs compare with employment projections and what employers report? I built this story for students and people starting their careers.
 
-- Choose charts that fit the question and the audience.
-- Use color, layout, and annotation to make information easier to understand.
-- Recognize misleading or confusing visualizations and explain how to improve them.
-- Build a clear narrative that connects evidence to a meaningful takeaway.
+**[Read the final interactive story →](better-than-us-final.html)**
 
-After graduation, I hope to apply these skills in work that connects technology, data, and better decision-making.
+[Part I · Proposal and sketches](final-project-part-one.html) · [Part II · Storyboard and interviews](final-project-part-two.html) · [Part III · Final write-up](final-project-part-three.html)
 
-## Portfolio
+## Course work
 
-### Examples & workshops
+- **[Critique by Design](critique-by-design.html)** · How I redesigned a chart about the world’s deadliest animals, with sketches and feedback.
+- **[Visualizing Government Debt](visualizing-government-debt.html)** · A Tableau exercise comparing changes in debt-to-GDP ratios between 2019 and 2023.
+- **[Examples & Workshops](dataviz-examples.html)** · A clarity exercise on housing affordability and links to other design examples.
 
-A collection of visualization examples, classroom exercises, and reflections on what makes a chart effective.
+## About this site
 
-[Explore examples & workshops →](dataviz-examples.html)
-
-### Visualizing Government Debt
-
-A future assignment exploring how different visual choices shape our understanding of government debt.
-
-[View assignment page →](visualizing-government-debt.html)
-
-### Critique by Design
-
-A space to evaluate an existing visualization, develop an alternative, and reflect on the redesign.
-
-[View critique & redesign →](critique-by-design.html) · [MakeoverMonday: Deadliest Animals →](deadliest-animals.html)
-
-### Final project
-
-My final data story will develop here, from the initial question and data sources to sketches, feedback, and the finished visualization.
-
-[Part I: Proposal](final-project-part-one.html) · [Part II: Development](final-project-part-two.html) · [Part III: Final story](final-project-part-three.html)
-
----
-
-### About this site
-
-Created for **Telling Stories with Data · CMU · Fall 2026**, using the [course portfolio template](https://github.com/cmustudent/tswd-portfolio-templates).
+Created for **Telling Stories with Data · CMU · Fall 2026** using the [course portfolio template](https://github.com/cmustudent/tswd-portfolio-templates).

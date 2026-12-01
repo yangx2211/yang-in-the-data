@@ -2,26 +2,14 @@
 layout: default
 ---
 
-[Home](./) · [Examples & workshops](dataviz-examples.html) · [Critique by Design](critique-by-design.html) · [Final project](final-project-part-one.html)
-
----
+[Home](./) · [Examples & workshops](dataviz-examples.html) · [Government debt](visualizing-government-debt.html)
 
 # Critique by Design
 
-*Assignment placeholder — work will be added as the course progresses.*
+## What are the world’s deadliest animals?
 
-## Original visualization
+The original Our World in Data chart makes the biggest numbers stand out. I wanted readers to be able to compare the smaller estimates too, so I put the animal groups on one bar chart and added a focus interaction that rescales the bars around the selected animal.
 
-The visualization, source, and intended audience will be documented here.
+[![Preview of the interactive chart comparing annual death estimates by animal group](assets/deadliest-animals/final-chart-overview.png)](deadliest-animals-chart.html)
 
-## Critique
-
-I will assess the message, chart choice, clarity, and use of color and annotation.
-
-## Redesign
-
-Sketches, feedback, and a revised visualization will be added here.
-
-## Reflection
-
-I will describe what changed, why it changed, and what I learned.
+[Read the critique, sketches, and peer feedback →](deadliest-animals.html) · [Open the interactive chart →](deadliest-animals-chart.html)
