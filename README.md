@@ -11,7 +11,7 @@ Hi, I’m Yang, an MISM student at Carnegie Mellon University. This portfolio br
 
 How do people’s expectations about AI and jobs compare with employment projections and what employers report? I built this story for students and people starting their careers.
 
-**[Read the final interactive story →](better-than-us-final.html)**
+<a class="portfolio-cta" href="better-than-us-final.html">Read the final interactive story →</a>
 
 [Part I · Proposal and sketches](final-project-part-one.html) · [Part II · Storyboard and interviews](final-project-part-two.html) · [Part III · Final write-up](final-project-part-three.html)
 

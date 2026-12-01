@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'en-US' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+</head>
+<body class="portfolio-page">
+  <div class="portfolio-shell">
+    <nav class="site-masthead" aria-label="Portfolio">
+      <a class="site-brand" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title }}</a>
+      <div class="site-nav-links">
+        {% assign in_project = page.url | slice: 0, 15 %}
+        <a href="{{ '/final-project-part-three.html' | relative_url }}"{% if in_project == '/final-project-' %} aria-current="true"{% endif %}>Final project</a>
+        <a href="{{ '/critique-by-design.html' | relative_url }}"{% if page.url == '/critique-by-design.html' or page.url == '/deadliest-animals.html' %} aria-current="true"{% endif %}>Critique</a>
+        <a href="{{ '/visualizing-government-debt.html' | relative_url }}"{% if page.url == '/visualizing-government-debt.html' %} aria-current="page"{% endif %}>Government debt</a>
+        <a href="{{ '/dataviz-examples.html' | relative_url }}"{% if page.url == '/dataviz-examples.html' %} aria-current="page"{% endif %}>Workshops</a>
+      </div>
+    </nav>
+    <main class="portfolio-content" id="content">
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>

@@ -3,7 +3,7 @@ layout: default
 title: Deadliest Animals · Critique and Redesign
 ---
 
-[Home](./) · [Critique by Design](critique-by-design.html)
+<p class="project-path" markdown="1">[Critique by Design](critique-by-design.html)</p>
 
 # What are the world’s deadliest animals?
 

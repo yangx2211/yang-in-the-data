@@ -2,9 +2,8 @@
 layout: default
 ---
 
-[Home](./) · [Examples & workshops](dataviz-examples.html) · [Critique by Design](critique-by-design.html) · [Final project](final-project-part-one.html)
+<p class="project-path" markdown="1">[Part II](final-project-part-two.html) · [Part III](final-project-part-three.html)</p>
 
----
 
 # Final Project · Part I
 

@@ -2,7 +2,7 @@
 layout: default
 ---
 
-[Home](./) · [Part I](final-project-part-one.html) · [Part III](final-project-part-three.html)
+<p class="project-path" markdown="1">[Part I](final-project-part-one.html) · [Part III](final-project-part-three.html)</p>
 
 # Final project · Part II
 

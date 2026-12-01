@@ -4,17 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Better Than Us and Replacing Us?</title>
+  <link rel="stylesheet" href="assets/css/portfolio.css">
   <style>
     :root {
       color-scheme: light;
-      --paper: #faf8f2;
-      --ink: #222420;
-      --muted: #585951;
-      --line: #d9d5ca;
+      --paper: var(--portfolio-paper, #faf8f2);
+      --ink: var(--portfolio-ink, #222420);
+      --muted: var(--portfolio-muted, #585951);
+      --line: var(--portfolio-line, #d9d5ca);
       --track: #e9e5da;
-      --blue: #29577b;
+      --blue: var(--portfolio-blue, #29577b);
       --blue-tint: #e5f1fa;
-      --orange: #ac542e;
+      --orange: var(--portfolio-accent, #ac542e);
     }
     * { box-sizing: border-box; }
     body {
@@ -25,7 +26,6 @@
     }
     main { max-width: 880px; margin-inline: auto; padding: clamp(36px, 8vw, 100px) clamp(18px, 5vw, 52px) 48px; }
     header { padding-bottom: clamp(30px, 6vw, 58px); }
-    .story-nav { margin-bottom: 1rem; font-size: .85rem; }
     .survey { margin: 0 0 .7rem; color: var(--muted); font-size: .9rem; }
     h1, h2 { margin: 0 0 .6rem; line-height: 1.15; font-weight: 650; }
     h1 { max-width: 19ch; font-size: clamp(2.35rem, 6vw, 4.1rem); }
@@ -188,8 +188,8 @@
 </head>
 <body>
 <main>
+  <nav class="site-masthead" aria-label="Portfolio"><a class="site-brand" href="./">Yang in the Data</a><div class="site-nav-links"><a href="final-project-part-three.html" aria-current="true">Final project</a> <a href="critique-by-design.html">Critique</a> <a href="visualizing-government-debt.html">Government debt</a> <a href="dataviz-examples.html">Workshops</a></div></nav>
   <header>
-    <nav class="story-nav" aria-label="Portfolio"><a href="./">Portfolio</a> · <a href="final-project-part-three.html">Project write-up</a></nav>
     <p class="survey">AI and the future of work in the U.S.</p>
     <h1>Better Than Us and Replacing Us?</h1>
     <p class="deck">In a 2024 survey, only 19% of U.S. adults thought AI would write better news stories than a journalist. Yet 59% expected AI to mean fewer journalism jobs. If you’re deciding where to start your career, the two answers raise a useful question. How do those expectations line up with job forecasts and with what employers report seeing today?</p>
