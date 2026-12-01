@@ -2,8 +2,9 @@
 layout: default
 ---
 
-<p class="project-path" markdown="1">[Part II](final-project-part-two.html) · [Part III](final-project-part-three.html)</p>
+[Home](./) · [Examples & workshops](dataviz-examples.html) · [Critique by Design](critique-by-design.html) · [Final project](final-project-part-one.html)
 
+---
 
 # Final Project · Part I
 

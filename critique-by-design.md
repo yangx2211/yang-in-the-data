@@ -2,6 +2,7 @@
 layout: default
 ---
 
+[Home](./) · [Examples & workshops](dataviz-examples.html) · [Government debt](visualizing-government-debt.html)
 
 # Critique by Design
 

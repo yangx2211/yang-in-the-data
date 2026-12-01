@@ -3,13 +3,13 @@ layout: default
 title: Final Project · Part III
 ---
 
-<p class="project-path" markdown="1">[Part I](final-project-part-one.html) · [Part II](final-project-part-two.html)</p>
+[Home](./) · [Part I](final-project-part-one.html) · [Part II](final-project-part-two.html)
 
 # Final project · Part III
 
 ## Better Than Us and Replacing Us?
 
-<a class="portfolio-cta" href="better-than-us-final.html">Read the final interactive story →</a>
+**[Read the final interactive story →](better-than-us-final.html)**
 
 ### Who I wrote it for
 
