@@ -5,7 +5,7 @@ permalink: /
 
 # About me
 
-Hi, I’m Yang, an MIS student at Carnegie Mellon University. This portfolio brings together my work in *Telling Stories with Data*, from classroom exercises to an interactive article about AI and jobs.
+Hi, I’m Yang, an MISM student at Carnegie Mellon University. This portfolio brings together my work in *Telling Stories with Data*, from classroom exercises to an interactive article about AI and jobs.
 
 ## Final project · Better Than Us, or Replacing Us?
 
