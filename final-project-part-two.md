@@ -6,7 +6,7 @@ layout: default
 
 # Final project · Part II
 
-## Better Than Us, or Replacing Us?
+## Better Than Us and Replacing Us?
 
 AI might do one part of a job well. What does that tell us about the future of the whole job? I’m exploring that question for readers who follow AI and work, especially students thinking about their first jobs.
 

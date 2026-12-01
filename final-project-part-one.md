@@ -8,7 +8,7 @@ layout: default
 
 # Final Project · Part I
 
-## Better Than Us, or Replacing Us?
+## Better Than Us and Replacing Us?
 
 <style>
 .part-one-cover { display: block; margin: 1.25rem 0 1.75rem; color: #293e4e; text-decoration: none; }
