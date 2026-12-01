@@ -7,7 +7,7 @@ title: Final Project · Part III
 
 # Final project · Part III
 
-## Better Than Us, or Replacing Us?
+## Better Than Us and Replacing Us?
 
 **[Read the final interactive story →](better-than-us-final.html)**
 

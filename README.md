@@ -7,7 +7,7 @@ permalink: /
 
 Hi, I’m Yang, an MISM student at Carnegie Mellon University. This portfolio brings together my work in *Telling Stories with Data*, from classroom exercises to an interactive article about AI and jobs.
 
-## Final project · Better Than Us, or Replacing Us?
+## Final project · Better Than Us and Replacing Us?
 
 How do people’s expectations about AI and jobs compare with employment projections and what employers report? I built this story for students and people starting their careers.
 
